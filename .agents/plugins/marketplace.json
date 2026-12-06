@@ -1,7 +1,7 @@
 {
   "name": "model-connector-for-research",
   "interface": {
-    "displayName": "Model Connector for Research"
+    "displayName": "Model Connectors for Research"
   },
   "plugins": [
     {
