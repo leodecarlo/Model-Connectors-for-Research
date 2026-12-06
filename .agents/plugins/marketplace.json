@@ -1,0 +1,20 @@
+{
+  "name": "model-connector-for-research",
+  "interface": {
+    "displayName": "Model Connector for Research"
+  },
+  "plugins": [
+    {
+      "name": "antigravity-consultant",
+      "source": {
+        "source": "local",
+        "path": "./plugins/antigravity-consultant"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

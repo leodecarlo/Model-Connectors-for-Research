@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "openai": {
+      "command": "python",
+      "args": ["-I", "${PLUGIN_ROOT}/server.py"],
+      "cwd": "${PLUGIN_ROOT}",
+      "timeoutSeconds": 255,
+      "tools": {
+        "consult": {"eager": true},
+        "list_models": {"eager": true}
+      }
+    }
+  }
+}

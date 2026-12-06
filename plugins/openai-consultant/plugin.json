@@ -1,0 +1,8 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "openai-consultant",
+  "displayName": "OpenAI Consultant",
+  "version": "0.1.0",
+  "description": "Work with GPT-6.2 Astra on explicit, constructive solutions through the local Codex CLI.",
+  "suggestedPrompts": ["Use OpenAI Consultant to develop and check an explicit solution to this problem."]
+}

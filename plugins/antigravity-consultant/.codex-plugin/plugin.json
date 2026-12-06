@@ -1,0 +1,14 @@
+{
+  "name": "antigravity-consultant",
+  "version": "0.2.1",
+  "description": "Collaborate on explicit, constructive solutions through Google's Antigravity CLI.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Antigravity Consultant",
+    "shortDescription": "An Antigravity second opinion",
+    "longDescription": "Work with an Antigravity model to develop an explicit solution, verify reasoning, or repair a proposed approach. Uses the official Antigravity CLI on this computer.",
+    "category": "Productivity",
+    "defaultPrompt": "Work with Antigravity Consultant to develop and check an explicit solution."
+  }
+}

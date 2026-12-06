@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "antigravity_consultant": {
+      "command": "python",
+      "args": ["-I", "server.py"],
+      "cwd": ".",
+      "tool_timeout_sec": 320
+    }
+  }
+}
